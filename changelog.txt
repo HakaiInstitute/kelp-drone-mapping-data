@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [1.1] - 2026-11-17
+## [1.1] - 2026-11-30
 
 Time series update: adds the 2025 and 2026 surveys and cleans up attribute values.
 
@@ -24,6 +24,7 @@ Time series update: adds the 2025 and 2026 surveys and cleans up attribute value
 * Removed the image_date field, a date-time copy of img_date whose time component (midnight) did not reflect survey time; img_date (date only) is the survey date
 * Data dictionary: updated value lists for conf, delin_meth, img_src, sensor, ke_species, skp_species
 * README: year range, citation, method text (Habitat-Mapper; kelp polygons are in NAD83 / BC Albers, EPSG:3005, not UTM zone 9 as stated in v1.0), list of GDB layers
+* Metadata report (docs/*.pdf): updated for v1.1 (2026 surveys, Habitat-Mapper and its output class values, BC Albers CRS, layer feature and field counts, sensor list, Table 1 survey years by site)
 
 ## [1.0] - 2025-10-09
 
