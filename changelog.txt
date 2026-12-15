@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2] - 2026-12-15
+
+Correction to the species labels of one survey.
+
+### Fixed
+
+* Triquetta 2020 (20200705_CentralCoast_Triquetta_rgb_kelp.shp): 14,706 m2 of Macrocystis pyrifera canopy was labelled Nereocystis luetkeana in v1.0 and v1.1. The polygons for this survey were rebuilt from the source classification (reprojected to BC Albers, dissolved by species, split into single parts, clipped to the Triquetta AOI, geometry repaired), as for the 2025 and 2026 surveys in v1.1. Kelp area in the Triquetta AOI is now 19,153 m2 Nereocystis luetkeana and 16,712 m2 Macrocystis pyrifera (was 33,863 m2 and 1,975 m2). Total kelp area changes from 35,838 m2 to 35,865 m2; the polygon count for this survey changes from 1,615 to 1,647. Other attributes for this survey are unchanged.
+* All other surveys are unchanged. Their species areas were checked against their source classifications and agree within 2%.
+
 ## [1.1] - 2026-11-30
 
 Time series update: adds the 2025 and 2026 surveys and cleans up attribute values.
