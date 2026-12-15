@@ -13,7 +13,7 @@ This data package represents a time series of canopy area of giant kelp, _Macroc
 This data package is freely available to everyone, following the principles of equitable access and benefit sharing. However, we expect all data users to give attribution to the data providers (read our data license) and the use of these data should happen in the light of fair use, i.e.: 1) respect the data providers, and provide helpful feedback on data quality, and 2) communicate and/or collaborate with the providers if you are considering using this dataset for manuscripts or other forms of reporting.
 
 ```
-Reshitnyk, L., & Holmes, K. (2026). Time series of surface kelp canopy area derived from remotely piloted aerial systems (RPAS, or drone) surveys, Central Coast, British Columbia (v1.1). Hakai Institute. https://doi.org/10.21966/9cbv-ra30
+Reshitnyk, L., & Holmes, K. (2026). Time series of surface kelp canopy area derived from remotely piloted aerial systems (RPAS, or drone) surveys, Central Coast, British Columbia (v1.2). Hakai Institute. https://doi.org/10.21966/9cbv-ra30
 ```
 ## Method
 
